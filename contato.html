@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - InkShowcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">InkShowcase</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="galeria.html">Catálogo</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Agende sua Sessão</h2>
+        <form class="contact-form">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com">
+
+            <label for="estilo">Estilo de Interesse:</label>
+            <select id="estilo" name="estilo">
+                <option value="oldschool">Old School</option>
+                <option value="realismo">Realismo</option>
+                <option value="aquarela">Aquarela</option>
+                <option value="outro">Outro</option>
+            </select>
+
+            <label for="mensagem">Ideia da Tatuagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva sua ideia..."></textarea>
+
+            <button type="submit" class="btn">Enviar Solicitação</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 InkShowcase. Desenvolvido para Engenharia de Software I.</p>
+    </footer>
+
+</body>
+</html>
